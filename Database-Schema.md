@@ -8,6 +8,7 @@
 | email           | email         | not null, unique      |
 | password        | varchar       | not null       |
 | is Host        | boolean       | not null       |
+| image          | varchar       |        |
 
 # Farms
 | __Column Name__ | __Data Type__ | __Details__ |
