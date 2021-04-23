@@ -15,13 +15,14 @@
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
 | name            | varchar       | not null, unique      |
-| Type        | varchar       | not null       |
+| type        | varchar       | not null       |
+| job        | varchar       | not null       |
 | description     | string        | not null      |
-| Address          | varchar       | not null       |
-| City          | varchar       | not null       |
-| Image          | varchar       | not null       |
-| Dates         | date       | not null       |
-| OwnerId          | integer       |        |
+| address          | varchar       | not null       |
+| city          | varchar       | not null       |
+| image          | varchar       | not null       |
+| dates         | date       | not null       |
+| ownerId          | integer       |        |
 
 
 # Reviews
