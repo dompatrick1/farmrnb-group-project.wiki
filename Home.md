@@ -6,6 +6,9 @@ Tired of city life? Want to experience the great outdoors and learn a new skill?
 ## [Our MVPs](https://github.com/dompatrick1/farmrnb-group-project/wiki/MVP-Feature)
 Check our out MVP features!
 
+## [User Stories](https://github.com/dompatrick1/farmrnb-group-project/wiki/User-Stores)
+Read our user stories!
+
 ## [Schema](https://github.com/dompatrick1/farmrnb-group-project/wiki/Database-Schema)
 Our Database Schema!
 
